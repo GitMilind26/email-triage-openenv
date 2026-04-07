@@ -20,7 +20,6 @@ COPY --from=builder /usr/local/lib/python3.11/site-packages /usr/local/lib/pytho
 COPY --from=builder /usr/local/bin/uvicorn /usr/local/bin/uvicorn
 COPY src/        ./src/
 COPY server.py .
-COPY scripts/    ./scripts/
 COPY README.md   .
 
 RUN chown -R appuser:appuser /app

@@ -19,7 +19,7 @@ WORKDIR /app
 COPY --from=builder /usr/local/lib/python3.11/site-packages /usr/local/lib/python3.11/site-packages
 COPY --from=builder /usr/local/bin/uvicorn /usr/local/bin/uvicorn
 COPY src/        ./src/
-COPY server.py  
+COPY server.py .
 COPY openenv.yaml .
 COPY scripts/    ./scripts/
 COPY README.md   .
